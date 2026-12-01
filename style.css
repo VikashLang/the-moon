@@ -1,0 +1,50 @@
+body,h1,h2,h3{
+    margin:0;
+    background-color:#FAF9F6;
+}
+
+.text-body{
+    font-family:sans-serif;
+    font-weight: 300;
+    font-width: 300;
+    font-size:100px;
+    text-transform:uppercase;
+    margin:0;
+    position:relative;
+    overflow:hidden 
+}
+.first,.second,.third{
+    margin:0;
+    padding:0;
+    height:100vh;
+}
+
+.first{
+    font-family:sans-serif;
+    font-weight: 300;
+    font-size:100px;
+    text-transform:uppercase;
+    display:flex;
+    justify-content:center;
+    /* flex-column:center; */
+    align-items:center;
+
+}
+.split-parent{
+    overflow:hidden;
+
+}
+.split-child{
+    display:inline-block
+}
+.text-heading{
+    width:900px
+}
+
+.moon{
+    position:fixed;
+    top:50%;
+    left:0;
+    transform:translate(-100%,-50%)
+    /* transform-origin:center center; */
+}
